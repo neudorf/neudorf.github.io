@@ -1,2 +1,3 @@
-#Josh Neudorf, Ph.D.
+**Josh Neudorf, Ph.D.**
+
 Principal Investigator
