@@ -59,7 +59,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
   - align: left
-    image: 
+    image: nikolai_safronov.jpg
     content: about_nikolai_safronov.md
     image_circular: false # crops the image to make it circular
     more_info: > 
