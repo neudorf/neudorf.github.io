@@ -15,6 +15,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>6-127 Clinical Sciences Building</p>
+      <p>University of Alberta</p>
       <p>11304 – 83 Ave NW</p>
       <p>Edmonton, Alberta, T6G 2B7</p>
   - align: left
