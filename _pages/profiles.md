@@ -18,9 +18,29 @@ profiles:
       <p>University of Alberta</p>
       <p>11304 – 83 Ave NW</p>
       <p>Edmonton, Alberta, T6G 2B7</p>
-  - align: left
+  - align: right
     image: praveen_prem.jpg
     content: about_praveen_prem.md
+    image_circular: false # crops the image to make it circular
+    more_info: > 
+  - align: left
+    image: 
+    content: about_vivian_pham.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+  - align: right
+    image: 
+    content: about_karina_lidman.md
+    image_circular: false # crops the image to make it circular
+    more_info: > 
+  - align: left
+    image: 
+    content: about_mataija_henderson.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+  - align: right
+    image: 
+    content: about_tessa_anderson.md
     image_circular: false # crops the image to make it circular
     more_info: > 
 ---
