@@ -1,3 +1,3 @@
 **Karina Lidman**
 
-Master's Project (CSD 900) Student, Department of Communication Sciences and Disorders, University of Alberta
+Master's Student, Department of Communication Sciences and Disorders, University of Alberta

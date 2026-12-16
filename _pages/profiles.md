@@ -18,7 +18,7 @@ profiles:
       <p>University of Alberta</p>
       <p>11304 – 83 Ave NW</p>
       <p>Edmonton, Alberta, T6G 2B7</p>
-  - align: right
+  - align: left
     image: praveen_prem.jpg
     content: about_praveen_prem.md
     image_circular: false # crops the image to make it circular
@@ -28,7 +28,7 @@ profiles:
     content: about_vivian_pham.md
     image_circular: false # crops the image to make it circular
     more_info: >
-  - align: right
+  - align: left
     image: 
     content: about_karina_lidman.md
     image_circular: false # crops the image to make it circular
@@ -38,9 +38,39 @@ profiles:
     content: about_mataija_henderson.md
     image_circular: false # crops the image to make it circular
     more_info: >
-  - align: right
+  - align: left
     image: 
     content: about_tessa_anderson.md
+    image_circular: false # crops the image to make it circular
+    more_info: > 
+  - align: left
+    image: 
+    content: about_armaan_saini.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+  - align: left
+    image: 
+    content: about_sofiia_zolotarova.md
+    image_circular: false # crops the image to make it circular
+    more_info: > 
+  - align: left
+    image: 
+    content: about_funda_yilmaz.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+  - align: left
+    image: 
+    content: about_nikolai_safronov.md
+    image_circular: false # crops the image to make it circular
+    more_info: > 
+  - align: left
+    image: 
+    content: about_alisa_tian.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+  - align: left
+    image: 
+    content: about_logan_sumich.md
     image_circular: false # crops the image to make it circular
     more_info: > 
 ---
