@@ -64,7 +64,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: > 
   - align: left
-    image: 
+    image: alisa_tian.jpeg
     content: about_alisa_tian.md
     image_circular: false # crops the image to make it circular
     more_info: >
