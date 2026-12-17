@@ -29,7 +29,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
   - align: left
-    image: 
+    image: karina_lidman.jpeg
     content: about_karina_lidman.md
     image_circular: false # crops the image to make it circular
     more_info: > 
