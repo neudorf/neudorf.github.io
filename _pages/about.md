@@ -47,7 +47,9 @@ I am looking for new students. You can be supervised at either Athabasca Univers
 - Reading
 - Semantic Memory
 - Attention
+- Plasticity
 - Aging
+- Clinical Translation
 
 ### Educational Credentials
 - 2022 Ph.D., Psychology, Cognitive Neuroscience, University of Saskatchewan
