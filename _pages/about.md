@@ -2,13 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>About me</a>. 
+subtitle: <a href='#'>About Josh Neudorf</a>. 
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
+    <p>Josh Neudorf, Ph.D.</p>
     <p>Assistant Professor, Psychology, Athabasca University</p>
     <p>Adjunct Professor, Psychology, University of Alberta</p>
     <p>Adjunct Professor, Department of Communication Sciences and Disorders, University of Alberta</p>
