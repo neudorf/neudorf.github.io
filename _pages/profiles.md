@@ -54,7 +54,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: > 
   - align: left
-    image: 
+    image: funda_yilmaz.png
     content: about_funda_yilmaz.md
     image_circular: false # crops the image to make it circular
     more_info: >
